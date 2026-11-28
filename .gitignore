@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+data_50k/
+data_100k/
+*.zip
+egyptian_arabic_embeddings_l4/
+egyptian-camelbert-embeddings-100k/
+egyptian_matryoshka_embeddings/
+egyptian-matryoshka-embeddings/
+egyptian_bge_m3_embeddings/
+egyptian-bge-m3-embeddings/
